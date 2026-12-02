@@ -1,0 +1,32 @@
+# Global Equity Outlook — December 2026
+
+_Generated December 02, 2026_
+
+---
+
+The U.S. macro backdrop entering December 2026 presents a distinctly tightening posture, with 
+
+the Fed expected to raise rates by a quarter point at its December 8-9 meeting, taking the federal funds target range from 3.75%-4.00% to 4.00%-4.25%. As of November 27, fed funds futures priced a 99.2% chance of this hike. Core PCE inflation remains elevated at 2.8% as of October 2026, well above the Fed's 2% target, while unemployment holds steady at 4.1% and real GDP growth registered +2.1% annualized in Q3. The 10-year Treasury yield closed at or above 5% on 27 trading days in 2026
+
+, and 
+
+the yield was 4.94% on November 27, 2026, up 0.94 points from a year earlier, with the 2026 average at 4.56% compared to 4.29% for 2025. Goldman Sachs economist David Mericle expects a December hike and another in March 2027, projecting a peak of 4.25% to 4.50%.  Financial conditions have tightened materially as the yield curve steepened, with the 10-year at 4.93% on November 30, 2026 and the 2-year at 4.74%, producing an upward-sloping curve with a +19 basis point spread.  The real policy rate, currently at roughly 0.6%, would rise to approximately 0.8% after a December hike
+
+, representing only modestly restrictive territory despite persistent above-target inflation—a dynamic that keeps the bar high for any near-term pivot. With 93% of S&P 500 companies having reported Q3 2026 results, year-over-year earnings growth stands at 32.9% with revenue growth of 14.6%, and 84% of companies have beaten EPS estimates. For Q4 2026, analysts project earnings growth of 28.9% and revenue growth of 14.3%, with full-year 2026 earnings growth expected at 34%. The blended net profit margin for Q3 2026 is 14.9%, below the previous quarter's 17.0% but above the year-ago margin of 13.0% and the 5-year average of 12.6%. Goldman Sachs Research finds AI-infrastructure companies account for nearly half of all earnings growth, while the broader economy of AI users reports only modest productivity gains. By sector, information technology's net margin reached 29.1%, well above last year's 25.4% and leading all other sectors. The constructive estimate revisions have broadened significantly in Q3 2026, rising across 8 of the 16 Zacks sectors—including Transportation, Finance, Aerospace, Industrials, Utilities, and Construction—alongside Tech and Energy. S&P 500 memory firms currently enjoy gross margins of roughly 80%, more than double their historical average, and across the semiconductor industry, gross margins sit at their highest level in decades with consensus expecting margins to remain at similar levels through 2028.  However, earnings reported by the "Magnificent 7" companies fell short of estimates by 4.9% in aggregate
+
+, signaling nascent deceleration in mega-cap momentum that may prompt a rotation into cyclical and value exposures as the AI infrastructure buildout matures. The EU economy held up better than expected in the first three quarters of 2026 with expansion of 1.3%, and is set to keep expanding over the forecast horizon with 2026 growth projected at 1.4% despite stronger and more persistent inflationary pressures. The Eurozone economy grew by 0.4% in Q3 2026, slowing from 0.6% in Q2, with Germany's economy expanding by just 0.2% while France contracted by 0.1%. The region has remained resilient, supported by heavy spending on AI, defense, and infrastructure, prompting forecasters to raise growth projections above 1% for 2026. In China, Q3 GDP growth registered 4.5% year-over-year, slightly above the 4.3% recorded in Q2 and surpassing market consensus of 4.4%
+
+, though 
+
+strength is concentrated in exports and high-tech manufacturing while property, investment, and consumption remain weak. European shares now trade at a 26% discount to their US counterparts, compared to the 41% gap in early 2025, with tech companies such as ASML even commanding a premium. Europe continues to trade at a substantial valuation discount to the United States of around 35%, with forward P/E ratios for European equity indices hovering near 15x compared with roughly 22x for U.S. benchmarks. European equities continue to trade at a meaningful discount to US equities on most valuation metrics, and this gap has already begun to narrow in 2026.  From a tactical standpoint, a significant valuation discount persists versus the United States, and with lending data to both the household and corporate sectors picking up, this outperformance should have further to run in 2026. The Russell 2000 is up 13% in 2026, ahead of the S&P 500's nearly 10% advance
+
+, signaling a broadening of market participation into smaller capitalization equities. The Russell trades at 16 times trailing 12-month earnings, a sharp discount to the S&P 500's multiple of roughly 25. Consensus estimates project Russell 2000 earnings-per-share growth of 40.5% in 2026 and 49.8% in 2027, exceeding expectations for the Russell 1000, although these forecasts partly reflect a lower earnings base. As of September 30, 2026, the Russell 2000 traded at a median EV/EBIT multiple of 16.3x versus 19.1x for the Russell 1000, with small-cap value stocks particularly attractive at 15.0x, below their 25-year historical average of 15.3x. Unlike previous false starts in small-cap rallies, the current move is backed by concrete earnings growth, with small-cap industrials and biotechs projected to see 18–35% earnings increases throughout the 2026 fiscal year. Over 40% of the Russell 2000 remains unprofitable
+
+, which introduces meaningful dispersion risk at the index level and underscores the importance of active selection within the asset class. The Russell 2000 is benefiting from lower borrowing costs, stronger small-cap earnings expectations, improving domestic growth, and a rotation away from expensive mega-cap technology stocks into more undervalued cyclical companies.  However, the reversal to Fed tightening creates asymmetric risk for duration-sensitive small caps; 
+
+as 10-year Treasury yields fluctuate near 4.5%-5.0%, the Russell 2000 thrives whenever yields dip, as lower yields reduce the cost of carry for niche growth industries
+
+—positioning dynamics that warrant a more selective, quality-oriented tilt within the small-cap allocation.
+
+---
+_For informational purposes only. Not investment advice. Generated using real-time web research synthesized by AI._
